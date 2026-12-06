@@ -1129,29 +1129,30 @@
     <div class="section-inner">
       <h2 class="section-heading">Projects</h2>
 
-      <!-- ENTERPRISE KNOWLEDGE COPILOT -->
-      <div class="project-card fade-in">
-        <div class="project-tag-row">
-          <span class="project-field-tag">Generative AI · RAG</span>
-          <span class="project-status-tag ongoing">Ongoing</span>
-        </div>
-        <div class="project-name">Evidence-Based <span>IT Helpdesk Assistant</span></div>
-        <p class="project-desc">
-          Evidence-based IT helpdesk assistant using Retrieval-Augmented Generation over a 30-document PDF knowledge base. Answers are grounded in retrieved source passages to reduce hallucination. Retrieval and generation quality are measured with RAGAS (faithfulness, answer relevancy, context precision and recall), targeting above 0.90 on the core metrics. Currently in active development, with a frontend and public deployment planned.
-        </p>
-        <div class="tech-stack">
-          <span class="tech-tag">Python</span>
-          <span class="tech-tag">LangChain</span>
-          <span class="tech-tag">Gemini</span>
-          <span class="tech-tag">Hugging Face Embeddings</span>
-          <span class="tech-tag">FAISS</span>
-          <span class="tech-tag">RAGAS</span>
-          <span class="tech-tag">Streamlit</span>
-        </div>
-        <div class="project-links">
-          <a href="https://github.com/adithkanakan/enterprise-knowledge-copilot" target="_blank" class="project-link primary">GitHub</a>
-        </div>
-      </div>
+            <!-- ENTERPRISE KNOWLEDGE COPILOT -->
+            <div class="project-card fade-in">
+              <div class="project-tag-row">
+                <span class="project-field-tag">Generative AI · RAG</span>
+                
+              </div>
+              <div class="project-name">Evidence-Based <span>IT Helpdesk Assistant</span></div>
+              <p class="project-desc">
+                An evidence-grounded IT helpdesk assistant built with Retrieval-Augmented Generation over a 30-document technical PDF corpus (1,085 indexed chunks). It retrieves passages with MMR search on a FAISS index, generates answers with Gemini, shows source citations with PDF page numbers and supporting excerpts, and <strong>abstains when the documents lack sufficient evidence</strong>. Every interaction is logged as JSON with retrieved contexts and latency. On a 20-question RAGAS evaluation, retrieval scored <strong>0.91 context precision</strong> and <strong>0.82 context recall</strong>; answer faithfulness (0.40) is the identified area for improvement. Includes a reproducible, validated index-building pipeline and five-scenario application smoke tests.
+              </p>
+              <div class="tech-stack">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">LangChain</span>
+                <span class="tech-tag">Gemini</span>
+                <span class="tech-tag">Hugging Face Embeddings</span>
+                <span class="tech-tag">FAISS</span>
+                <span class="tech-tag">RAGAS</span>
+                <span class="tech-tag">Ollama</span>
+                <span class="tech-tag">Streamlit</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/adithkanakan/enterprise-knowledge-copilot" target="_blank" class="project-link primary">GitHub</a>
+              </div>
+            </div>
 
       <!-- ENERGYWISE -->
       <div class="project-card fade-in fade-in-delay-1">
